@@ -2,6 +2,12 @@
 
 Ứng dụng Android tối giản giúp cộng tổng đơn hàng nhanh nhất, tích hợp chụp ảnh hóa đơn / tin nhắn / sổ ghi tay để tự động nhận diện số tiền và cộng vào đơn ngay trên thiết bị (offline 100%, không cần API key).
 
+## Tải file APK cài trực tiếp
+
+- **Tải ngay**: [TinhDon-v1.0.0.apk (37 MB)](https://github.com/tuan-na95/tinh-don-android/raw/main/releases/TinhDon-v1.0.0.apk)
+- Hỗ trợ: Android 7.0 trở lên (`arm64-v8a`, `armeabi-v7a`).
+- Cách cài: Tải file `.apk` về điện thoại → mở file → cho phép *"Cài đặt ứng dụng không rõ nguồn gốc"* nếu máy hỏi → Cài đặt.
+
 ## Tính năng chính
 
 - **Cộng dồn đơn hàng cực nhanh**:
