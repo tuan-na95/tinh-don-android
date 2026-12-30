@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Calculator body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,26h40c3.3,0 6,2.7 6,6v44c0,3.3 -2.7,6 -6,6H34c-3.3,0 -6,-2.7 -6,-6V32c0,-3.3 2.7,-6 6,-6z" />
+    <!-- Display screen -->
+    <path
+        android:fillColor="#CCFBF1"
+        android:pathData="M36,33h36c1.1,0 2,0.9 2,2v11c0,1.1 -0.9,2 -2,2H36c-1.1,0 -2,-0.9 -2,-2V35c0,-1.1 0.9,-2 2,-2z" />
+    <!-- Plus symbol -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M43,55h4v14h-4zM38,60h14v4h-14z" />
+    <!-- Camera viewfinder dot -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M64,56m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,56m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+</vector>
